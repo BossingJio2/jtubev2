@@ -1,13 +1,14 @@
 {
-  "name": "JTube — Ad-Free Video & Music",
+  "name": "JTube Music — Ad-Free Audio & Video",
   "short_name": "JTube",
-  "description": "Ad-free YouTube & Spotify-class player with instant Audio/Video switching, synced lyrics, SponsorBlock, 10-band EQ, and offline collections.",
+  "description": "Ad-free YouTube Music & Video PWA with Song/Video switching, synced lyrics, SponsorBlock, 10-band EQ, and offline collections.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "any",
-  "background_color": "#09090f",
-  "theme_color": "#09090f",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#030307",
+  "theme_color": "#030307",
   "categories": ["music", "entertainment", "video"],
   "icons": [
     {
@@ -31,12 +32,12 @@
   ],
   "shortcuts": [
     {
-      "name": "Search & Import",
+      "name": "Search Music",
       "short_name": "Search",
       "url": "./#search"
     },
     {
-      "name": "Albums & Playlists",
+      "name": "Your Library",
       "short_name": "Library",
       "url": "./#library"
     }
